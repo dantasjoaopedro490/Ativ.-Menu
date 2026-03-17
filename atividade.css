@@ -1,0 +1,43 @@
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li{display: inline}
+
+a{
+    text-decoration: nome;
+    padding: 10px;
+}
+.menu{
+    background-color: #c20000;/*Plano de Fundo*/
+    padding: 15px;/*Espaçamento interno*/
+    text-align: center;
+}
+.menu li{
+    display: inline;/*deixa na horizontal*/
+}
+.menu a{
+    color: rgb(0, 0, 0);/*texto cor branca*/
+    text-decoration: none;/*retirar a linha embaixo do link*/
+    padding: 15px;/*espaçamento interno*/
+    font-size: 20px;
+}
+.menu a:hover{
+    background-color: #ffffff;
+}
+h1{
+    text-align: center;
+}
+section {
+  background-color: #cecece;
+  padding: 1em;
+  margin-bottom: 1.5em;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+p{
+    text-align: left;
+}
